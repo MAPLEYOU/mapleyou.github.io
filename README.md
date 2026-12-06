@@ -16,6 +16,7 @@
 
 | 文章 | 分类 | 日期 |
 | --- | --- | --- |
+| [RAG 没死，它只是从架构降级成了零件](https://mapleyou.github.io/posts/rag-2026-not-dead/) | AI 应用笔记 | 2026-12-06 |
 | [AI 应用层怎么学：三个项目、12 周，从 RAG 到 Agent](https://mapleyou.github.io/posts/ai-app-learning-plan/) | AI 应用笔记 | 2026-12-06 |
 | [在 DSH 里养一只 QQ 机器人：SnowLuma + Aurabot 全流程](https://mapleyou.github.io/posts/dsh-dafeiyu/) | 折腾记录 | 2026-10-31 |
 | [Linux 内核没有 class，凭什么玩面向对象？](https://mapleyou.github.io/posts/linux-c-oo/) | 系统底层 | 2026-10-04 |
